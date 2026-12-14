@@ -1,0 +1,35 @@
+{
+  "name": "@1v1/web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "NEXT_DIST_DIR=.next-build next build",
+    "start": "NEXT_DIST_DIR=.next-build next start",
+    "typecheck": "tsc --noEmit",
+    "test:smoke": "node --experimental-strip-types --test smoke.test.ts",
+    "test:phase": "node --experimental-strip-types --test phase-labels.test.ts",
+    "test:unit": "node --experimental-strip-types --test lib/*.test.ts"
+  },
+  "dependencies": {
+    "@1v1/db": "workspace:*",
+    "@1v1/proto": "workspace:*",
+    "@1v1/ui": "workspace:*",
+    "@monaco-editor/react": "^4.7.0",
+    "framer-motion": "^12.42.2",
+    "ioredis": "^5.4.2",
+    "next": "^15.5.22",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "socket.io-client": "^4.8.3",
+    "@1v1/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
+  }
+}

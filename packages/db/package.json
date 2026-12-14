@@ -1,0 +1,40 @@
+{
+  "name": "@1v1/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./validators": "./src/validators.ts",
+    "./interview": "./src/interview-bank.ts",
+    "./problems": "./src/problems.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verify": "node --experimental-strip-types src/gate.ts",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev",
+    "push": "prisma db push",
+    "seed": "node --experimental-strip-types prisma/seed.ts",
+    "studio": "prisma studio",
+    "seed:interview": "node --experimental-strip-types prisma/seed-interview.ts",
+    "seed:users": "node --experimental-strip-types prisma/seed-users.ts",
+    "solutions": "node --experimental-strip-types src/verify-solutions.ts",
+    "samples": "node --experimental-strip-types src/samples.ts",
+    "audit-wrong": "node --experimental-strip-types src/audit-wrong.ts",
+    "coverage": "node --experimental-strip-types src/coverage.ts",
+    "verify-seed": "node --experimental-strip-types src/verify-seed.ts",
+    "fill": "node --experimental-strip-types src/fill.ts",
+    "timing": "node --experimental-strip-types src/timing.ts"
+  },
+  "dependencies": {
+    "@1v1/proto": "workspace:*",
+    "@prisma/client": "^6.3.0",
+    "ioredis": "^5.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prisma": "^6.3.0",
+    "typescript": "^5.9.3"
+  }
+}
