@@ -98,8 +98,7 @@ A few of these are load-bearing in non-obvious ways:
 **Prerequisites:** Node 20+, pnpm 9+, Docker (for Postgres, Redis and the judge sandbox), and Python 3 (the problem bank's reference solutions).
 
 ```bash
-git clone https://github.com/utpalsharma1/1v1code
-cd 1v1code
+# Open a terminal in the downloaded project folder.
 pnpm install
 
 cp .env.example .env
@@ -204,7 +203,3 @@ The reason is a bug that has now happened sixteen times: *a check that reported 
 ## License
 
 **AGPL-3.0.** The code is fully open to read, run, learn from and self-host. What it does not permit is taking it closed-source as a competing hosted service: because this is a network application, the AGPL's network clause means anyone who runs a modified version publicly has to publish their changes. That is the right trade for a product intended to launch — maximally open for anyone assessing, learning from, or contributing to it, while the one thing it protects against is the one thing worth protecting against.
-
----
-
-Built by [@utpalsharma1](https://github.com/utpalsharma1). The full design brief lives in [`CLAUDE.md`](CLAUDE.md) and the build log, including every decision reversed and why, is in [`PROGRESS.md`](PROGRESS.md).
